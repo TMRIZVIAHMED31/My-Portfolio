@@ -57,7 +57,7 @@ export const skillGroups = [
   },
   {
     title: "Tools & Platforms",
-    items: ["Git", "GitHub", "Vercel", "Render", "Cloudinary", "VS Code", "Trello"],
+    items: ["Git", "GitHub", "Linux", "Docker", "Vercel", "Render", "Cloudinary", "VS Code", "Trello"],
   },
 ]
 
