@@ -73,6 +73,22 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    title: "SmartPay – Digital Payment Management System",
+    subtitle: "Full Stack",
+    description:
+      "A full-stack digital payment management application that integrates Java, Spring Boot, Python, RESTful APIs, and MySQL.",
+    highlights: [
+      "Developed a full-stack digital payment management application using Java, Spring Boot, Python, and modern web technologies",
+      "Integrated frontend and backend services through RESTful APIs for smooth communication and application functionality",
+      "Implemented database integration using MySQL to manage application data efficiently",
+      "Incorporated Python-based functionality alongside the Java backend to support application services",
+      "Configured Docker for containerization, with the frontend deployed on Vercel and backend services on Render",
+    ],
+    stack: ["Java", "Spring Boot", "Python", "MySQL", "REST APIs", "Docker", "Vercel", "Render"],
+    live: "https://smart-pay-sage.vercel.app",
+    github: "https://github.com/TMRIZVIAHMED31/Smart-Pay",
+  },
+  {
     title: "E-Commerce Platform",
     subtitle: "MERN Stack",
     description:

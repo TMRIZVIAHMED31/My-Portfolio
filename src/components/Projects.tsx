@@ -23,7 +23,7 @@ export function Projects() {
         <SectionHeading
           index="03 / projects"
           title="Featured projects"
-          subtitle="Two full-stack MERN applications, deployed to production."
+          subtitle="Full-stack applications, deployed to production."
         />
 
         <div className="grid gap-6 lg:grid-cols-2">
